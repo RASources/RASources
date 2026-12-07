@@ -1,8 +1,10 @@
 ## Olá! Eu sou Rafael Correia 👋
 
-- 🔭 **Hoje trabalho como:** Orçamentista / Pricing
-- 🌱 **Estudando:** Banco de Dados & HTML
-- ⚡ **Gosto de** desafios e resolver problemas lógicos
+- 🎓 **Estudante de Banco de Dados** — Centro Universitário das Américas (FAM), 5º semestre
+- 💼 **Estagiário na Vivo (Telefônica)**
+- 🎯 **Objetivo:** minha primeira oportunidade como **Analista de Dados**
+- 🌱 **Estudando:** SQL, Python (pandas), Power BI e Excel
+- ⚡ **Gosto de** desafios e resolver problemas lógicos com dados
 
 ---
 
@@ -18,12 +20,26 @@
 ### 💻 Tech Stack
 
 <div align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" height="30">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" height="30">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="30">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="30">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg" alt="JS" width="40" height="30">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="40" height="30">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="40" height="30">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="30">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="40" height="30">
 </div>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
+  <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Excel">
+</div>
+
+---
+
+### 📌 Projetos em destaque
+
+- 🔜 **Análise SQL — Olist:** análise do e-commerce brasileiro com SQL (em construção)
+- 🔜 **Análise de dados com Python:** limpeza e visualização de dados públicos (em construção)
 
 ---
 
