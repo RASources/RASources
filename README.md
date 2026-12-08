@@ -43,6 +43,7 @@
 ### 📌 Projetos em destaque
 
 - ✅ **[Análise SQL — Olist](https://github.com/RASources/olist-sql-analysis):** análise do e-commerce brasileiro com SQL e SQLite — R$ 13,2 mi em receita, 96.478 pedidos entregues
+- ✅ **[Word Alert](https://github.com/RASources/word-alert):** extensão para Chrome que monitora palavras em páginas e mostra alertas personalizados (JavaScript, Manifest V3)
 - 🔜 **Análise de dados com Python:** limpeza e visualização de dados públicos (em construção)
 
 ---
