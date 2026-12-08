@@ -6,13 +6,17 @@
 - 🌱 **Estudando:** SQL, Python (pandas), Power BI e Excel
 - ⚡ **Gosto de** desafios e resolver problemas lógicos com dados
 
+<div align="center">
+  <img src="assets/data-gif.gif" alt="Analista de dados trabalhando" width="480">
+</div>
+
 ---
 
 ### 📊 Minhas Estatísticas
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=RASources&show_icons=true&theme=dracula&include_all_commits=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RASources&layout=compact&langs_count=16&theme=radical&count_private=true" />
+  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=RASources&show_icons=true&theme=dracula" />
+  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=RASources&layout=compact&langs_count=8&theme=dracula" />
 </div>
 
 ---
@@ -38,7 +42,7 @@
 
 ### 📌 Projetos em destaque
 
-- 🔜 **Análise SQL — Olist:** análise do e-commerce brasileiro com SQL (em construção)
+- ✅ **[Análise SQL — Olist](https://github.com/RASources/olist-sql-analysis):** análise do e-commerce brasileiro com SQL e SQLite — R$ 13,2 mi em receita, 96.478 pedidos entregues
 - 🔜 **Análise de dados com Python:** limpeza e visualização de dados públicos (em construção)
 
 ---
