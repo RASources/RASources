@@ -1,7 +1,6 @@
 ## Olá! Eu sou Rafael Correia 👋🏾
 
 - 🎓 **Estudante de Banco de Dados** — Centro Universitário das Américas (FAM), 5º semestre
-- 💼 **Estagiário na Vivo (Telefônica)**
 - 🎯 **Objetivo:** minha primeira oportunidade como **Analista de Dados**
 - 🌱 **Estudando:** SQL, Python (pandas), Power BI e Excel
 - ⚡ **Gosto de** desafios e resolver problemas lógicos com dados
