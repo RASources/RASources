@@ -1,4 +1,4 @@
-## Olá! Eu sou Rafael Correia 👋
+## Olá! Eu sou Rafael Correia 👋🏾
 
 - 🎓 **Estudante de Banco de Dados** — Centro Universitário das Américas (FAM), 5º semestre
 - 💼 **Estagiário na Vivo (Telefônica)**
