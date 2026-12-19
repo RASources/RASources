@@ -2,7 +2,7 @@
 
 - 🎓 **Estudante de Banco de Dados** — Centro Universitário das Américas (FAM), 5º semestre
 - 💼 **Experiência:** 10+ anos de experiência profissional
-- 📍 **Localização:** Diadema, SP
+- 📍  **Localização:** Diadema, SP
 - 🎯 **Objetivo:** buscando estágio em dados — minha primeira oportunidade como **Analista de Dados**
 - 🌱 **Estudando:** SQL, Python (pandas), Power BI e Excel
 - ⚡ **Gosto de** desafios e resolver problemas lógicos com dados
