@@ -1,7 +1,9 @@
 ## Olá! Eu sou Rafael Correia 👋🏾
 
 - 🎓 **Estudante de Banco de Dados** — Centro Universitário das Américas (FAM), 5º semestre
-- 🎯 **Objetivo:** minha primeira oportunidade como **Analista de Dados**
+- 💼 **Experiência:** 10+ anos de experiência profissional
+- 📍 **Localização:** Diadema, SP
+- 🎯 **Objetivo:** buscando estágio em dados — minha primeira oportunidade como **Analista de Dados**
 - 🌱 **Estudando:** SQL, Python (pandas), Power BI e Excel
 - ⚡ **Gosto de** desafios e resolver problemas lógicos com dados
 
@@ -38,8 +40,8 @@
 ### 📌 Projetos em destaque
 
 - ✅ **[Análise SQL — Olist](https://github.com/RASources/olist-sql-analysis):** análise do e-commerce brasileiro com SQL e SQLite — R$ 13,2 mi em receita, 96.478 pedidos entregues
+- ✅ **[Claro – Cuida Antes](https://github.com/RASources/claro-cuida-antes):** dashboard interativo de churn de telecom com Power BI (DAX, modelagem) — receita em risco, segmentos críticos e alertas
 - ✅ **[Word Alert](https://github.com/RASources/word-alert):** extensão para Chrome que monitora palavras em páginas e mostra alertas personalizados (JavaScript, Manifest V3)
-- 🔜 **Análise de dados com Python:** limpeza e visualização de dados públicos (em construção)
 
 ---
 
@@ -47,7 +49,7 @@
 
 <div align="center">
   <a href="https://instagram.com/Rafonts_" target="_blank"><img src="https://img.shields.io/badge/Instagram-E22E40?style=for-the-badge&logo=Instagram&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/rafael-cbs" target="_blank"><img src="https://img.shields.io/badge/linkedin-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/rafael-cbs" target="_blank"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="mailto:Rafaelcorreiabsilva@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </div>
 
